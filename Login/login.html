@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <title>Modern Login Page | AsmrProg</title>
+</head>
+
+<body>
+
+    <div class="container" id="container">
+        <div class="form-container sign-up">
+            <form>
+                <h1>Create Account</h1>
+                <div class="input-group">
+      <i class="fa-solid fa-store"></i>
+      <input type="text" id="storeName" name="storeName" required placeholder=" ">
+      <label for="storeName">Store Name</label>
+    </div>
+
+    <div class="input-group">
+      <i class="fa-solid fa-user"></i>
+      <input type="text" id="fullName" name="fullName" required placeholder=" ">
+      <label for="fullName">Full Name</label>
+    </div>
+
+    <div class="input-group">
+      <i class="fa-solid fa-envelope"></i>
+      <input type="email" id="email" name="email" required placeholder=" ">
+      <label for="email">Email Address</label>
+    </div>
+
+    <div class="input-group">
+      <i class="fa-solid fa-phone"></i>
+      <input type="number" id="contact" name="contact" required placeholder=" ">
+      <label for="contact">Contact / WhatsApp No.</label>
+    </div>
+
+    <div class="input-group">
+      <i class="fa-solid fa-id-card"></i>
+      <input type="text" id="pan" name="pan" placeholder=" ">
+      <label for="pan">PAN No. (optional)</label>
+    </div>
+
+    <div class="input-group">
+      <i class="fa-solid fa-file-invoice"></i>
+      <input type="text" id="gst" name="gst" placeholder=" ">
+      <label for="gst">GST No. (optional)</label>
+    </div>
+
+    <div class="input-group">
+      <select id="businessType" name="businessType" required>
+        <option value="">Select Business Type</option>
+        <option>Distributor</option>
+        <option>Wholesaler</option>
+        <option>Retailer</option>
+        <option>Gym owner/trainer</option>
+        <option>Individual</option>
+      </select>
+    </div>
+
+    <div class="address-section">
+      <div class="address-grid">
+        <input type="text" id="addr1" name="addr1" required placeholder="Address Line 1">
+        <input type="number" id="pincode" name="pincode" required placeholder="Pincode">
+        <input type="text" id="city" name="city" required placeholder="City">
+        <input type="text" id="state" name="state" required placeholder="State">
+      </div>
+    </div>
+                <button>Sign Up</button>
+            </form>
+        </div>
+        <div class="form-container sign-in">
+            <form>
+                <h1>Sign In</h1>
+                <div class="social-icons">
+                    <a href="#" class="icon"><i class="fa-brands fa-google-plus-g"></i></a>
+                    <a href="#" class="icon"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" class="icon"><i class="fa-brands fa-github"></i></a>
+                    <a href="#" class="icon"><i class="fa-brands fa-linkedin-in"></i></a>
+                </div>
+                <span>or use your email password</span>
+                <input type="email" placeholder="Email">
+                <input type="password" placeholder="Password">
+                <a href="#">Forget Your Password?</a>
+                <button>Sign In</button>
+            </form>
+        </div>
+        <div class="toggle-container">
+            <div class="toggle">
+                <div class="toggle-panel toggle-left">
+                    <h1>Welcome Back!</h1>
+                    <p>Enter your personal details to use all of site features</p>
+                    <button class="hidden" id="login">Sign In</button>
+                </div>
+                <div class="toggle-panel toggle-right">
+                    <h1>Hello, Friend!</h1>
+                    <p>Register with your personal details to use all of site features</p>
+                    <button class="hidden" id="register">Sign Up</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

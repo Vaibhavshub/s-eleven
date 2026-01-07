@@ -1,0 +1,44 @@
+<div class="rotater">
+    
+    <!-- Navigation Tabs -->
+    <div class="tabs-wrapper">
+          <video class="bg-video" autoplay muted loop playsinline>
+  <source src="/assets/Image/1s.mp4" type="video/mp4">
+  Your browser does not support the video tag.
+</video>
+        <button class="tab-btn active" data-category="whey"><span>WHEY POWDER</span></button>
+        <button class="tab-btn" data-category="sachet"><span>SACHET / EFFERVESCENT TABLET</span></button>
+        <button class="tab-btn" data-category="tablets"><span>TABLETS / CAPSULES</span></button>
+        <button class="tab-btn" data-category="moctail"><span>MOCTAIL / COCKTAIL BOMBS</span></button>
+        <button class="tab-btn" data-category="protein"><span>PROTEIN / ENERGY BARS</span></button>
+    </div>
+
+    <!-- 3D Gallery -->
+    <div class="gallery-container">
+      
+       <div class="title" id="galleryTitle">WHEY POWDER</div>
+        <div class="gallery-wrapper">
+            <div class="gallery-track">
+                <div class="gallery-item"><div class="item-label">01</div></div>
+                <div class="gallery-item"><div class="item-label">02</div></div>
+                <div class="gallery-item"><div class="item-label">03</div></div>
+                <div class="gallery-item"><div class="item-label">04</div></div>
+                <div class="gallery-item"><div class="item-label">05</div></div>
+                <div class="gallery-item"><div class="item-label">06</div></div>
+            </div>
+        </div>
+        <div class="nav-buttons">
+            <button class="nav-btn" onclick="prevItem()">❮</button>
+            <button class="nav-btn" onclick="nextItem()">❯</button>
+        </div>
+        <div class="counter"><span id="current">3</span> / <span id="total">6</span></div>
+    </div>
+
+    <!-- Product Info -->
+    <div class="product-info">
+        <h2 class="product-title" id="productTitle"></h2>
+        <p class="product-description"></p>
+    </div>
+</div>
+
+

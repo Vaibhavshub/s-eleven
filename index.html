@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>S-eleven Nutrition</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" href="/assets/Image/favicon_icon.png" type="image/png" width="100px">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="/Navbar/navbar.css">
+    <link rel="stylesheet" href="/Footer/footer.css">
+</head>
+<body>
+    <div id="navbar"></div>
+
+    <!-- Main Content -->
+    <div class="main-content">
+        <!-- Carousel Section -->
+        <div class="carousel-section">
+            <div class="carousel-container">
+                <div class="carousel-wrapper">
+                    <div class="carousel-track" id="carouselTrack">
+                        <a href="https://example.com/product1" class="carousel-slide" data-slide="0">
+                            <img src="assets/Image/bonaza.webp" alt="Product 1">
+                        </a>
+                        <a href="https://example.com/product2" class="carousel-slide" data-slide="1">
+                            <img src="assets/Image/we trand-01 (1).webp" alt="Product 2">
+                        </a>
+                        <a href="https://example.com/product3" class="carousel-slide" data-slide="2">
+                            <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=1200&h=400&fit=crop" alt="Product 3">
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Navigation Arrows -->
+                <button class="carousel-btn prev" id="carouselPrev" aria-label="Previous slide">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <button class="carousel-btn next" id="carouselNext" aria-label="Next slide">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+
+                <!-- Dot Indicators -->
+                <div class="carousel-dots" id="carouselDots">
+                    <button class="dot active" data-slide="0" aria-label="Go to slide 1"></button>
+                    <button class="dot" data-slide="1" aria-label="Go to slide 2"></button>
+                    <button class="dot" data-slide="2" aria-label="Go to slide 3"></button>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="tag-line" id="tagline" title="Health-Tag">
+            <div class="content">Take stairs, walk during breaks, or do short exercises (like squats) while watching TV
+            </div>
+        </div>
+    
+   
+        <div class="hero-section">
+            <div class="hero-text">
+                <h1>Welcome to <span class="gradient-text">S-ELEVEN</span></h1>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed vitae risus vitae urna interdum fermentum. Suspendisse potenti. Integer euismod, ligula non hendrerit rhoncus, urna nisl malesuada lorem, ac aliquam odio urna non velit. 
+                     vitae urna interdum fermentum. Suspendisse potenti. Integer euismod, ligula non hendrerit rhoncus, urna nisl malesuada lorem, ac aliquam odio urna non velit. Curabitur sagittis quam a orci elementum, id feugiat justo viverra.</p>
+                <div class="cta-group">
+                    <button class="hero-btn primary" onclick="addDemoItem()">
+                        <i class="fas fa-arrow-right"></i>
+                        Try Demo
+                    </button>
+                    <button class="hero-btn secondary" onclick="document.querySelector('.search-input').focus(); toggleSearchModal();">
+                        <i class="fas fa-play-circle"></i>
+                        Watch Demo
+                    </button>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="image-placeholder">
+                    <img src="logo.png">
+                </div>
+            </div>
+        </div>
+       
+
+        
+ 
+
+        <div class="offer-banner">
+            <img src="assets/Image/gif_home_page.webp" class="img" style="border-radius: 50px;">
+        </div>
+
+        <div class="wrapper">
+
+    <!-- SVG CURVED DOTTED LINE -->
+    <svg class="curve-line" width="30%" height="150">
+        <path d="M 200 00 C 240 20, 450 180, 650 80" 
+              stroke="#333" 
+              stroke-width="4" 
+              stroke-dasharray="8 10"
+              fill="none" />
+    </svg>
+
+    <div class="cards-row">
+
+        <div class="card" onclick="alert('Logistic Clicked!')" style="transform: rotate(-6deg);">
+            <span class="number">01</span>
+            <img src="https://cdn-icons-png.flaticon.com/512/4149/4149678.png" class="icon">
+            <h3>Logistic</h3>
+        </div>
+
+        <div class="card" onclick="alert('Brands Clicked!')" style="transform: rotate(4deg);">
+            <span class="number">02</span>
+            <img src="https://cdn-icons-png.flaticon.com/512/5968/5968767.png" class="icon">
+            <h3>Brands</h3>
+        </div>
+
+        <div class="card" onclick="alert('Our Vision Clicked!')" style="transform: rotate(-5deg);">
+            <span class="number">03</span>
+            <img src="https://cdn-icons-png.flaticon.com/512/1829/1829581.png" class="icon">
+            <h3>Our Vision</h3>
+        </div>
+
+        <div class="card" onclick="alert('Business Family Clicked!')" style="transform: rotate(3deg);">
+            <span class="number">04</span>
+            <img src="https://cdn-icons-png.flaticon.com/512/3209/3209265.png" class="icon">
+            <h3>Business Family</h3>
+        </div>
+
+    </div>
+
+</div>
+
+
+
+        <div class="features-grid">
+        <!-- Feature 1: Secure Payment -->
+        <div class="feature-card">
+            <div class="feature-icon">
+                <i class="fas fa-lock payment-icon" style="color: #27ae60;"></i>
+            </div>
+            <h3>100% Safe & Secure Payment</h3>
+            <p>Your transactions are protected with enterprise-grade encryption</p>
+        </div>
+
+        <!-- Feature 2: Free Shipping -->
+        <div class="feature-card">
+            <div class="feature-icon">
+                <i class="fas fa-truck shipping-icon" style="color: #3498db;"></i>
+            </div>
+            <h3>Free Shipping</h3>
+            <p>Enjoy complimentary delivery on all orders</p>
+        </div>
+
+        <!-- Feature 3: Authenticity Certified -->
+        <div class="feature-card">
+            <div class="feature-icon">
+                <i class="fas fa-certificate certified-icon" style="color: #e74c3c;"></i>
+            </div>
+            <h3>Authenticity Certified</h3>
+            <p>100% genuine products guaranteed with certification</p>
+        </div>
+
+        <!-- Feature 4: Earn Cash Points -->
+        <div class="feature-card">
+            <div class="feature-icon">
+                <i class="fas fa-coins cashback-icon" style="color: #f39c12;"></i>
+            </div>
+            <h3>Shop & Earn Cash Points</h3>
+            <p>Earn rewards with every purchase and redeem them later</p>
+        </div>
+    </div>
+
+
+
+    <div id="message" class="message"></div>
+    <tale-section></tale-section>
+<div class="banner">
+        <h1 class="banner-title">Be the First to Know! Subscribe for Exclusive Discounts</h1>
+        
+        <form class="form-wrapper" id="joinForm">
+            <div class="input-wrapper">
+                <span class="input-icon"><i class="fa-solid fa-square-envelope"></i></span>
+                
+                <input type="email" id="email" name="email" placeholder="Email" required>
+            </div>
+            <button type="submit" class="btn-signup">Sign Up</button>
+        </form>
+    </div>  
+
+    <div id="footer"></div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+   
+    <script src="/tale_se/tale_se.js"></script>
+    <script src="/Navbar/loadnav.js"></script>
+    <script src="/Footer/footerload.js"></script>
+</body>
+</html>

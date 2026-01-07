@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tale of SE</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <link rel="icon" href="/assets/Image/favicon_icon.png" type="image/png" width="100px">
+    <link rel="stylesheet" href="/universal_hub/universal.css">
+    <link rel="stylesheet" href="/Navbar/navbar.css">
+    <link rel="stylesheet" href="/Footer/footer.css">
+    <link rel="stylesheet" href="/universal_hub/rotater/rotater.css">
+    
+     </head>
+    <body>
+        <div id="navbar"></div>
+        
+        <!-- Carousel Section -->
+        <div class="carousel-section">
+            <div class="carousel-container">
+                <div class="carousel-wrapper">
+                    <div class="carousel-track" id="carouselTrack">
+                        <a href="https://example.com/product1" class="carousel-slide" data-slide="0">
+                            <img src="/assets/Image/bonaza.webp" alt="Product 1">
+                        </a>
+                        <a href="https://example.com/product2" class="carousel-slide" data-slide="1">
+                            <img src="/assets/Image/we trand-01 (1).webp" alt="Product 2">
+                        </a>
+                        <a href="https://example.com/product3" class="carousel-slide" data-slide="2">
+                            <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=1200&h=400&fit=crop" alt="Product 3">
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Navigation Arrows -->
+                <button class="carousel-btn prev" id="carouselPrev" aria-label="Previous slide">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <button class="carousel-btn next" id="carouselNext" aria-label="Next slide">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+
+                <!-- Dot Indicators -->
+                <div class="carousel-dots" id="carouselDots">
+                    <button class="dot active" data-slide="0" aria-label="Go to slide 1"></button>
+                    <button class="dot" data-slide="1" aria-label="Go to slide 2"></button>
+                    <button class="dot" data-slide="2" aria-label="Go to slide 3"></button>
+                </div>
+            </div>
+        </div>
+
+        <div class="explain_para">
+            <p class="reveal">GSAP (GreenSock Animation Platform) is a powerful JavaScript  smooth web animations.<br>
+It helps developers bring life to static web pages with motion and interaction.<br>
+Animations created with GSAP are fast and optimized for performance.<br>
+It works consistently across all modern browsers and devices.<br>
+GSAP provides precise control over timing and animation sequences.<br>
+Complex animations can be built with very little code.<br>
+It supports animations for text, images, and UI components.<br>
+GSAP is widely used in modern websites and web applications.<br>
+It improves user engagement through visual storytelling.<br>
+With GSAP, creating professional animations becomes simple and efficient.</p>
+        </div>
+        
+        <div id="rotater"></div>
+       
+        <div class="features-wrapper">
+        <!-- Desktop View -->
+        <div class="features-grid">
+            <!-- Card 1: High-Tech -->
+            <div class="feature-card">
+                <div class="feature-label">High-Tech</div>
+                <div class="feature-title">OMNI CHANNEL</div>
+                <div class="feature-icon">🧠</div>
+                <p class="feature-description">Order Tech leveraging AI</p>
+                
+                <div class="feature-items">
+                    <div class="feature-item">
+                        <div class="feature-item-icon">✓</div>
+                        <div class="feature-item-text">
+                            <div class="feature-item-label">Fully automated <span class="red-dot"></span></div>
+                            <div class="feature-item-desc">STATE OF THE ART Manufacturing Plant</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 2: Wide Distribution -->
+            <div class="feature-card">
+                <div class="feature-label">Wide Distribution</div>
+                <div class="feature-title">Coverage</div>
+                <div class="feature-icon">🌍</div>
+                <p class="feature-description">In over 50+ Logistics Network, equivalent distance from Earth to Moon and back 9 times over</p>
+                
+                <div class="feature-items">
+                    <div class="feature-item">
+                        <div class="feature-item-icon">📦</div>
+                        <div class="feature-item-text">
+                            <div class="feature-item-label">200,000+ SQFT</div>
+                            <div class="feature-item-desc">Warehouse Space</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 3: Minimal Home Delivery -->
+            <div class="feature-card">
+                <div class="feature-label">Minimal Home</div>
+                <div class="feature-title">Delivery Time</div>
+                <div class="feature-icon">🏠</div>
+                <p class="feature-description">from Nearby Stores</p>
+                
+                <div class="feature-items">
+                    <div class="feature-item">
+                        <div class="feature-item-icon">✈️</div>
+                        <div class="feature-item-text">
+                            <div class="feature-item-label">BEST IN CLASS</div>
+                            <div class="feature-item-desc">Transport</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Horizontal Scroll View -->
+        <div class="features-mobile-scroll">
+            <div class="mobile-scroll-wrapper" id="mobileScroll">
+                <div class="mobile-features-container">
+                    <!-- Card 1: High-Tech -->
+                    <div class="mobile-feature-card">
+                        <div class="feature-label">High-Tech</div>
+                        <div class="feature-title">OMNI CHANNEL</div>
+                        <div class="feature-icon">🧠</div>
+                        <p class="feature-description">Order Tech leveraging AI</p>
+                        
+                        <div class="feature-items">
+                            <div class="feature-item">
+                                <div class="feature-item-icon">✓</div>
+                                <div class="feature-item-text">
+                                    <div class="feature-item-label">Fully automated <span class="red-dot"></span></div>
+                                    <div class="feature-item-desc">STATE OF THE ART Manufacturing Plant</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 2: Wide Distribution -->
+                    <div class="mobile-feature-card">
+                        <div class="feature-label">Wide Distribution</div>
+                        <div class="feature-title">Coverage</div>
+                        <div class="feature-icon">🌍</div>
+                        <p class="feature-description">In over 50+ Logistics Network</p>
+                        
+                        <div class="feature-items">
+                            <div class="feature-item">
+                                <div class="feature-item-icon">📦</div>
+                                <div class="feature-item-text">
+                                    <div class="feature-item-label">200,000+ SQFT</div>
+                                    <div class="feature-item-desc">Warehouse Space</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 3: Minimal Home Delivery -->
+                    <div class="mobile-feature-card">
+                        <div class="feature-label">Minimal Home</div>
+                        <div class="feature-title">Delivery Time</div>
+                        <div class="feature-icon">🏠</div>
+                        <p class="feature-description">from Nearby Stores</p>
+                        
+                        <div class="feature-items">
+                            <div class="feature-item">
+                                <div class="feature-item-icon">✈️</div>
+                                <div class="feature-item-text">
+                                    <div class="feature-item-label">BEST IN CLASS</div>
+                                    <div class="feature-item-desc">Transport</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+       <div class="video_animation">
+    <video autoplay muted loop playsinline>
+        <source src="/assets/Image/12.mp4" type="video/mp4">
+    </video>
+</div>
+
+        <analytics-dashboard></analytics-dashboard>
+        <expertise-carousel></expertise-carousel>
+
+       <div id="footer"></div> 
+       <script src="analytics-dashboard.js"></script> 
+       <script src="expertise-carousel.js"></script> 
+<script src="/Navbar/loadnav.js"></script>
+<script src="/universal_hub/rotater/loadrotater.js"></script>
+        <script src="/Footer/footerload.js"></script>
+         <script src="/universal_hub/universal.js"></script>
+</body>
+</html>

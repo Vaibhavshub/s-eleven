@@ -1,0 +1,43 @@
+.rotater { margin: 40px auto; width: 100%; max-width: 1400px; }
+.bg-video {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  object-fit: cover;
+  z-index: -1;
+}
+
+/* Tabs */
+.tabs-wrapper { display: flex; gap:0;  border-radius:10px; overflow:hidden; box-shadow:0 10px 30px rgba(0,0,0,0.15);}
+.tab-btn { flex:1; padding:48px 15px; border:none; background:#D4A5A5; color:#333; font-size:13px; font-weight:bold; cursor:pointer; transition:all 0.4s; text-transform:uppercase; letter-spacing:0.5px; display:flex; align-items:center; justify-content:center;}
+.tab-btn span { display:block; transition:transform 0.3s; }
+.tab-btn:hover:not(.active) { background:#e0b5b5; transform: translateY(-2px);}
+.tab-btn.active { background:#8B1538; color:#fff; transform:scale(1.05); font-size:14px; box-shadow: inset 0 0 20px rgba(0,0,0,0.2);}
+.tab-btn.active span { animation: popIn 0.5s ease;}
+@keyframes popIn {0%{transform:scale(0.8); opacity:0.7;}50%{transform:scale(1.1);}100%{transform:scale(1);opacity:1;}}
+
+/* Gallery */
+.gallery-container { width:100%; height:80vh; display:flex; align-items:center; justify-content:center; perspective:1200px; position:relative; overflow:hidden; margin-top: -10px;}
+.gallery-wrapper, .gallery-track { width:100%; height:100%; display:flex; align-items:center; justify-content:center; transform-style: preserve-3d; position:relative;}
+.gallery-item { position:absolute; width:300px; height:400px; background:#222; border-radius:8px; display:flex; align-items:center; justify-content:center; font-size:48px; font-weight:bold; user-select:none; opacity:0.4; transform:scale(0.7); cursor:grab; box-shadow:0 20px 60px rgba(0,0,0,0.8); transition:all 0.4s ease; }
+.gallery-item img { width:100%; height:100%; object-fit:cover;}
+.item-label { position:absolute; bottom:15px; left:15px; font-size:14px; font-weight:600; }
+
+.title { position:absolute; top:60px; left:50%; transform:translateX(-50%); font-size:32px; font-weight:bold; z-index:50;}
+.nav-buttons { position:absolute; bottom:60px; left:50%; transform:translateX(-50%); display:flex; gap:20px; z-index:100;}
+.nav-btn { width:50px; height:50px; border-radius:50%; border:2px solid #666; background: rgba(255,255,255,0.1); color:red; font-size:24px; display:flex; align-items:center; justify-content:center; cursor:pointer; transition:all 0.3s ease; backdrop-filter:blur(10px);}
+.nav-btn:hover { background: rgba(255,255,255,0.2); border-color:#fff; box-shadow:0 0 20px rgba(255,255,255,0.3);}
+.nav-btn:active { transform: scale(0.95); }
+
+.counter { position:absolute; bottom:60px; right:60px; font-size:14px; color:black; z-index:50;}
+
+/* Product Info */
+.product-info { text-align:center; margin-top:40px; }
+.product-title { font-size:32px; color:#fff; font-weight:700; }
+.product-description { font-size:16px; color:#ccc; }
+
+/* Responsive */
+@media(max-width:768px){ .gallery-item{width:150px;height:225px;} .title{font-size:24px;} .nav-buttons{bottom:20px;} .counter{bottom:20px;right:20px;} .tab-btn{font-size:11px;padding:12px 8px;} .product-title{font-size:24px;} }
+@media(max-width:480px){ .gallery-item{width:120px;height:180px;} .title{font-size:18px;} .tab-btn{font-size:10px;padding:10px 5px;} .product-title{font-size:18px;} }
